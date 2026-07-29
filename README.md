@@ -39,7 +39,3 @@
 - 📉 Reduced MTTD, MTTR, MTWTF.
 - 📈 Increased ROI, OKRs, KPIs, ETH, and serotonin.
 - ♾️ 200+ Bitbucket commits. 8,000 LoC. Infinite chaos.
-
----
-
-[![My user statistics](images/userstats.svg)](https://github.com/cicirello/user-statistician)
