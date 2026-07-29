@@ -1,6 +1,5 @@
 <div align="center">
 	<h1>Hi! I'm <a href="https://nealwang.dev">Neal Wang</a> 🐬 !</h1>
-    <div><code>// TODO: insert inspirational quote</code></div>
 	<br />
 	<a href="https://gnu.org/gnu/linux-and-gnu.en.html"><img src="https://img.shields.io/badge/OS-GNU/Linux-cdd6f4?style=flat&logo=gnu" /></a>
 	<a href="https://nixos.org"><img src="https://img.shields.io/badge/DISTRO-NixOS-74c7ec?style=flat&logo=nixos" /></a>
@@ -23,19 +22,8 @@
 
 ---
 
-## About Me
-
-**Full-Stack DevSecBizAIOps Ninja Unicorn 🦄 • Cloud-Native Zero-Trust Thought Leader 🧠 • Friday-Afternoon-Force-Push-to-Prod Evangelist 🚨**
-
-- Favourite Languages: Haskell / TailwindCSS / Jira tickets
-- Favourite Vim Command: `:norm`
-- Favourite Song: ▶︎ •၊၊||၊|။||||။‌‌‌‌‌၊|• 9:12
-- Favourite Regex: `^https?:\/\/(www\.)?(youtube\.com\/watch\?v=|youtu\.be\/)(dQw4w9WgXcQ|dQw4w9WgXcQ(&|\?).*|dQw4w9WgXcQ\/.*|.*[&?]v=dQw4w9WgXcQ(&.*)?|.*v%3DdQw4w9WgXcQ.*|.*%2Fwatch%3Fv%3DdQw4w9WgXcQ.*|.*embed\/dQw4w9WgXcQ.*|.*[&?]list=.*dQw4w9WgXcQ.*|.*redirect=.*dQw4w9WgXcQ.*)$`
-
 ## Work Experience
 
-- 🔎 Deployed end-to-end serverless, hyperoptimised, micro-monolith logs inspector (RabbitMQ + WebSockets + Kafka-adjacent vibes) for enterprise-grade RCA via polyglot stack.
-- 🚀 Integrated AI/ML/CV/AR/IoT/NLP/NFT/LOL pipelines for real-time edge inference on smart factory devices (powered by TypeScriptReactMUICSharpASPNETCore™ and caffeine).
-- 📉 Reduced MTTD, MTTR, MTWTF.
-- 📈 Increased ROI, OKRs, KPIs, ETH, and serotonin.
-- ♾️ 200+ Bitbucket commits. 8,000 LoC. Infinite chaos.
+- Data Engineer @ Amazon (Internship)
+- Data / ML / Full-Stack Engineer @ Schweitzer Engineering Laboratories (Internship)
+- CSE Teaching Assistant @ Paul G. Allen School of Computer Science and Engineering, University of Washington
