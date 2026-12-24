@@ -24,6 +24,7 @@
 
 ## Work Experience
 
+- Software Engineer @ Microsoft (Internship)
 - Data Engineer @ Amazon (Internship)
 - Data / ML / Full-Stack Engineer @ Schweitzer Engineering Laboratories (Internship)
 - CSE Teaching Assistant @ Paul G. Allen School of Computer Science and Engineering, University of Washington
